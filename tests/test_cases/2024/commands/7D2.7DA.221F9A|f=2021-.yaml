@@ -31,6 +31,12 @@ test_cases:
     7DA1009621F9A0E0044
     7DA2180037000000000
 - expected_values:
+    SIENNAH_HVBAT_C: 0.2
+    SIENNAH_HVBAT_V: 292
+  response: |-
+    7DA1009621F9A0E0049
+    7DA2100000200000000
+- expected_values:
     SIENNAH_HVBAT_C: -6.7
     SIENNAH_HVBAT_V: 295
   response: |-
@@ -42,12 +48,6 @@ test_cases:
   response: |-
     7DA1009621F9A0E004A
     7DA2100FFF800000000
-- expected_values:
-    SIENNAH_HVBAT_C: 0
-    SIENNAH_HVBAT_V: 297
-  response: |-
-    7DA1009621F9A0E004A
-    7DA2140000000000000
 - expected_values:
     SIENNAH_HVBAT_C: -93.6
     SIENNAH_HVBAT_V: 392
