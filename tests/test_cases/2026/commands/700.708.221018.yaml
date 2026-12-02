@@ -7,6 +7,9 @@ test_cases:
     SIENNAH_INJECTOR_PORT: 2.838
   response: 708056210180B16
 - expected_values:
+    SIENNAH_INJECTOR_PORT: 2.872
+  response: 708056210180B38
+- expected_values:
     SIENNAH_INJECTOR_PORT: 5.843
   response: 7080562101816D3
 - expected_values:

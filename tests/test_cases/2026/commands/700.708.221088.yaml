@@ -4,6 +4,9 @@ test_cases:
     SIENNAH_EXHAUST_VVT_ANGLE_B1: 0
   response: '708056210880000'
 - expected_values:
+    SIENNAH_EXHAUST_VVT_ANGLE_B1: 3.70065
+  response: 70805621088017B
+- expected_values:
     SIENNAH_EXHAUST_VVT_ANGLE_B1: 8.96358
   response: '708056210880396'
 - expected_values:

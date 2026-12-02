@@ -5,6 +5,9 @@ test_cases:
   response: '7080762101902318000'
 - expected_values:
     SIENNAH_INJECTION: BOTH
+  response: 7080762101902668A8C
+- expected_values:
+    SIENNAH_INJECTION: BOTH
   response: 7080762101902728AF0
 - expected_values:
     SIENNAH_INJECTION: BOTH

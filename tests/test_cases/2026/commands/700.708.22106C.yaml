@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     SIENNAH_DIST_SINCE_BAT_DISC: 15825
   response: 7080562106C3DD1
+- expected_values:
+    SIENNAH_DIST_SINCE_BAT_DISC: 15826
+  response: 7080562106C3DD2

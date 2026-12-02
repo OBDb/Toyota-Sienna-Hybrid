@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     SIENNAH_EXHAUST_VVT_OVER_ADV_LEARN_B1: 91.11325
   response: 7080562108F2472
+- expected_values:
+    SIENNAH_EXHAUST_VVT_OVER_ADV_LEARN_B1: 91.99215
+  response: 7080562108F24CC

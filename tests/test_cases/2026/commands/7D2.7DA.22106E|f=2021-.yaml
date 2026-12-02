@@ -4,6 +4,9 @@ test_cases:
     SIENNAH_AC_POWER_CONS: 0
   response: 7DA0462106E00
 - expected_values:
+    SIENNAH_AC_POWER_CONS: 0.6
+  response: 7DA0462106E0C
+- expected_values:
     SIENNAH_AC_POWER_CONS: 0.7
   response: 7DA0462106E0E
 - expected_values:

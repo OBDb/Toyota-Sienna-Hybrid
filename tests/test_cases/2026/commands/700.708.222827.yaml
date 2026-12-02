@@ -12,3 +12,9 @@ test_cases:
 - expected_values:
     SIENNAH_ELECTRIC_WATER_PUMP: 4120
   response: '7080462282767'
+- expected_values:
+    SIENNAH_ELECTRIC_WATER_PUMP: 4960
+  response: 708046228277C
+- expected_values:
+    SIENNAH_ELECTRIC_WATER_PUMP: 5000
+  response: 708046228277D

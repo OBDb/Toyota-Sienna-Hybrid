@@ -9,6 +9,11 @@ test_cases:
     SIENNAH_MISFIRE_CNT: 0
   response: |-
     70810086210A5000000
+    7082100CA0000000000
+- expected_values:
+    SIENNAH_MISFIRE_CNT: 0
+  response: |-
+    70810086210A5000000
     7082100D20000000000
 - expected_values:
     SIENNAH_MISFIRE_CNT: 0

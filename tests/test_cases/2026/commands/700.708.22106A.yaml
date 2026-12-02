@@ -4,6 +4,9 @@ test_cases:
     SIENNAH_FUEL_PUMP_DUTY_RATIO: 30
   response: 7080562106A01EC
 - expected_values:
+    SIENNAH_FUEL_PUMP_DUTY_RATIO: 230.48781
+  response: 7080562106A0EC4
+- expected_values:
     SIENNAH_FUEL_PUMP_DUTY_RATIO: 236.64634
   response: 7080562106A0F29
 - expected_values:

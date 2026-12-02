@@ -1,6 +1,9 @@
 command_id: 7C0.7C8.221022
 test_cases:
 - expected_values:
+    SIENNAH_FUEL_LEVEL: 22.89
+  response: 7C80562102208F1
+- expected_values:
     SIENNAH_FUEL_LEVEL: 30.81
   response: 7C8056210220C09
 - expected_values:

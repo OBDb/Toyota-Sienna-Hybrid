@@ -27,3 +27,6 @@ test_cases:
 - expected_values:
     SIENNAH_EOP: 128.51562
   response: 70805621074066D
+- expected_values:
+    SIENNAH_EOP: 371.5625
+  response: '708056210741294'
