@@ -1,0 +1,8 @@
+command_id: 700.708.22106C
+test_cases:
+- expected_values:
+    SIENNAH_DIST_SINCE_BAT_DISC: 15824
+  response: 7080562106C3DD0
+- expected_values:
+    SIENNAH_DIST_SINCE_BAT_DISC: 15825
+  response: 7080562106C3DD1

@@ -1,0 +1,20 @@
+command_id: 700.708.221018
+test_cases:
+- expected_values:
+    SIENNAH_INJECTOR_PORT: 0
+  response: '708056210180000'
+- expected_values:
+    SIENNAH_INJECTOR_PORT: 2.838
+  response: 708056210180B16
+- expected_values:
+    SIENNAH_INJECTOR_PORT: 5.843
+  response: 7080562101816D3
+- expected_values:
+    SIENNAH_INJECTOR_PORT: 5.966
+  response: 70805621018174E
+- expected_values:
+    SIENNAH_INJECTOR_PORT: 6.644
+  response: 7080562101819F4
+- expected_values:
+    SIENNAH_INJECTOR_PORT: 6.726
+  response: 708056210181A46

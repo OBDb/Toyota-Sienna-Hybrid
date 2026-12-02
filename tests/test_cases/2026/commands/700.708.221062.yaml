@@ -1,0 +1,14 @@
+command_id: 700.708.221062
+test_cases:
+- expected_values:
+    SIENNAH_EXHAUST_VVT_OCV_CONTROL_DUTY: 10.59586
+  response: 7080562106206C8
+- expected_values:
+    SIENNAH_EXHAUST_VVT_OCV_CONTROL_DUTY: 10.8217
+  response: 7080562106206ED
+- expected_values:
+    SIENNAH_EXHAUST_VVT_OCV_CONTROL_DUTY: 39.26452
+  response: '708056210621921'
+- expected_values:
+    SIENNAH_EXHAUST_VVT_OCV_CONTROL_DUTY: 43.05486
+  response: 708056210621B8E

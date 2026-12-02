@@ -1,0 +1,29 @@
+command_id: 7D2.7DA.221FA6|fc=1,f=2021-
+test_cases:
+- expected_values:
+    SIENNAH_ODO_1FA6: 16747.4
+  response: 7DA07621FA600028E32
+- expected_values:
+    SIENNAH_ODO_1FA6: 16747.6
+  response: 7DA07621FA600028E34
+- expected_values:
+    SIENNAH_ODO_1FA6: 16747.9
+  response: 7DA07621FA600028E37
+- expected_values:
+    SIENNAH_ODO_1FA6: 16748.2
+  response: 7DA07621FA600028E3A
+- expected_values:
+    SIENNAH_ODO_1FA6: 16748.6
+  response: 7DA07621FA600028E3E
+- expected_values:
+    SIENNAH_ODO_1FA6: 16748.9
+  response: 7DA07621FA600028E41
+- expected_values:
+    SIENNAH_ODO_1FA6: 16749
+  response: 7DA07621FA600028E42
+- expected_values:
+    SIENNAH_ODO_1FA6: 16749.2
+  response: 7DA07621FA600028E44
+- expected_values:
+    SIENNAH_ODO_1FA6: 16749.5
+  response: 7DA07621FA600028E47

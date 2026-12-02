@@ -1,0 +1,8 @@
+command_id: 7D2.7DA.221F5B|fc=1,f=2021-
+test_cases:
+- expected_values:
+    SIENNAH_SOC: 55.29412
+  response: 7DA04621F5B8D
+- expected_values:
+    SIENNAH_SOC: 65.09804
+  response: 7DA04621F5BA6

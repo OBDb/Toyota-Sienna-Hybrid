@@ -1,0 +1,23 @@
+command_id: 7D2.7DA.22106E|f=2021-
+test_cases:
+- expected_values:
+    SIENNAH_AC_POWER_CONS: 0
+  response: 7DA0462106E00
+- expected_values:
+    SIENNAH_AC_POWER_CONS: 0.7
+  response: 7DA0462106E0E
+- expected_values:
+    SIENNAH_AC_POWER_CONS: 0.75
+  response: 7DA0462106E0F
+- expected_values:
+    SIENNAH_AC_POWER_CONS: 0.8
+  response: 7DA0462106E10
+- expected_values:
+    SIENNAH_AC_POWER_CONS: 0.85
+  response: 7DA0462106E11
+- expected_values:
+    SIENNAH_AC_POWER_CONS: 0.9
+  response: 7DA0462106E12
+- expected_values:
+    SIENNAH_AC_POWER_CONS: 1.15
+  response: 7DA0462106E17

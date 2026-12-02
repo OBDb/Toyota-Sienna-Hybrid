@@ -1,0 +1,20 @@
+command_id: 700.708.221017
+test_cases:
+- expected_values:
+    SIENNAH_INJ_VOL: 0
+  response: '708056210170000'
+- expected_values:
+    SIENNAH_INJ_VOL: 1.90781
+  response: 7080562101717D9
+- expected_values:
+    SIENNAH_INJ_VOL: 3.12312
+  response: 70805621017270A
+- expected_values:
+    SIENNAH_INJ_VOL: 3.95844
+  response: 70805621017317B
+- expected_values:
+    SIENNAH_INJ_VOL: 4.54781
+  response: 7080562101738D9
+- expected_values:
+    SIENNAH_INJ_VOL: 4.565
+  response: '708056210173910'

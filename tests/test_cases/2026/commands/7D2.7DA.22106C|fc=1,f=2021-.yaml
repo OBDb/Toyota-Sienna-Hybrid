@@ -1,0 +1,18 @@
+command_id: 7D2.7DA.22106C|fc=1,f=2021-
+test_cases:
+- expected_values:
+    SIENNAH_HVBAT_SOC_MAX: 60.5
+    SIENNAH_HVBAT_SOC_MIN: 54.5
+  response: 7DA0662106C6E796D
+- expected_values:
+    SIENNAH_HVBAT_SOC_MAX: 60.5
+    SIENNAH_HVBAT_SOC_MIN: 55
+  response: 7DA0662106C6E796E
+- expected_values:
+    SIENNAH_HVBAT_SOC_MAX: 64
+    SIENNAH_HVBAT_SOC_MIN: 54.5
+  response: 7DA0662106C6E806D
+- expected_values:
+    SIENNAH_HVBAT_SOC_MAX: 65
+    SIENNAH_HVBAT_SOC_MIN: 54.5
+  response: 7DA0662106C6E826D

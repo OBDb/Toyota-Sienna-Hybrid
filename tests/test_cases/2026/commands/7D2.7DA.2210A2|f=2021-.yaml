@@ -1,0 +1,44 @@
+command_id: 7D2.7DA.2210A2|f=2021-
+test_cases:
+- expected_values:
+    SIENNAH_RM_TQ: -1.25
+    SIENNAH_RM_TQ_REQ: -304
+  response: |-
+    7DA100C6210A27ED07F
+    7DA21F404007FF60400
+- expected_values:
+    SIENNAH_RM_TQ: 0
+    SIENNAH_RM_TQ_REQ: -1
+  response: |-
+    7DA100C6210A27FFF80
+    7DA2100040080000000
+- expected_values:
+    SIENNAH_RM_TQ: 0.375
+    SIENNAH_RM_TQ_REQ: 0
+  response: |-
+    7DA100C6210A2800080
+    7DA2104040080030400
+- expected_values:
+    SIENNAH_RM_TQ: -0.125
+    SIENNAH_RM_TQ_REQ: 3
+  response: |-
+    7DA100C6210A2800380
+    7DA210004007FFF0000
+- expected_values:
+    SIENNAH_RM_TQ: -40.75
+    SIENNAH_RM_TQ_REQ: 1910
+  response: |-
+    7DA100C6210A287767E
+    7DA21B504007EBA0400
+- expected_values:
+    SIENNAH_RM_TQ: -0.375
+    SIENNAH_RM_TQ_REQ: 3484
+  response: |-
+    7DA100C6210A28D9C7F
+    7DA21FF04007FFD0400
+- expected_values:
+    SIENNAH_RM_TQ: 0.25
+    SIENNAH_RM_TQ_REQ: 4960
+  response: |-
+    7DA100C6210A2936080
+    7DA2100040080020400

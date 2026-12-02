@@ -1,0 +1,20 @@
+command_id: 700.708.22106A
+test_cases:
+- expected_values:
+    SIENNAH_FUEL_PUMP_DUTY_RATIO: 30
+  response: 7080562106A01EC
+- expected_values:
+    SIENNAH_FUEL_PUMP_DUTY_RATIO: 236.64634
+  response: 7080562106A0F29
+- expected_values:
+    SIENNAH_FUEL_PUMP_DUTY_RATIO: 241.21951
+  response: 7080562106A0F74
+- expected_values:
+    SIENNAH_FUEL_PUMP_DUTY_RATIO: 243.78049
+  response: 7080562106A0F9E
+- expected_values:
+    SIENNAH_FUEL_PUMP_DUTY_RATIO: 245.97561
+  response: 7080562106A0FC2
+- expected_values:
+    SIENNAH_FUEL_PUMP_DUTY_RATIO: 251.40244
+  response: 7080562106A101B

@@ -1,0 +1,8 @@
+command_id: 7D2.7DA.2215F8|f=2021-
+test_cases:
+- expected_values:
+    SIENNAH_12V_T: 20
+  response: 7DA056215F80258
+- expected_values:
+    SIENNAH_12V_T: 20.2
+  response: 7DA056215F8025A

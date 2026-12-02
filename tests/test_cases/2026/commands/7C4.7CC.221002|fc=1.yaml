@@ -1,0 +1,11 @@
+command_id: 7C4.7CC.221002|fc=1
+test_cases:
+- expected_values:
+    SIENNAH_AAT_7C4_V2: 21.74
+  response: 7CC05621002087E
+- expected_values:
+    SIENNAH_AAT_7C4_V2: 25.35
+  response: 7CC0562100209E7
+- expected_values:
+    SIENNAH_AAT_7C4_V2: 25.62
+  response: 7CC056210020A02

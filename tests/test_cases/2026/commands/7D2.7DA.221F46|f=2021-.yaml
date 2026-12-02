@@ -1,0 +1,8 @@
+command_id: 7D2.7DA.221F46|f=2021-
+test_cases:
+- expected_values:
+    SIENNAH_AAT_7D2: 20
+  response: 7DA04621F463C
+- expected_values:
+    SIENNAH_AAT_7D2: 21
+  response: 7DA04621F463D

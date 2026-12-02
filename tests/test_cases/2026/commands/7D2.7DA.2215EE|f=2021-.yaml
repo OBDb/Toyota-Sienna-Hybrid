@@ -1,0 +1,29 @@
+command_id: 7D2.7DA.2215EE|f=2021-
+test_cases:
+- expected_values:
+    SIENNAH_12V_V_V2: 14.1641
+  response: 7DA056215EE2D8C
+- expected_values:
+    SIENNAH_12V_V_V2: 14.1641
+  response: 7DA056215EE2D92
+- expected_values:
+    SIENNAH_12V_V_V2: 14.1641
+  response: 7DA056215EE2D94
+- expected_values:
+    SIENNAH_12V_V_V2: 14.1641
+  response: 7DA056215EE2D96
+- expected_values:
+    SIENNAH_12V_V_V2: 14.1641
+  response: 7DA056215EE2D98
+- expected_values:
+    SIENNAH_12V_V_V2: 14.1641
+  response: 7DA056215EE2D9E
+- expected_values:
+    SIENNAH_12V_V_V2: 14.1641
+  response: 7DA056215EE2DAA
+- expected_values:
+    SIENNAH_12V_V_V2: 14.1641
+  response: 7DA056215EE2DB2
+- expected_values:
+    SIENNAH_12V_V_V2: 14.1641
+  response: 7DA056215EE2DBE

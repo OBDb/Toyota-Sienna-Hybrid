@@ -1,0 +1,30 @@
+command_id: 700.708.221043
+test_cases:
+- expected_values:
+    SIENNAH_EWP_RPM: 3875
+    SIENNAH_EWP_TARGET_VSS: 3875
+  response: 708056210439B9B
+- expected_values:
+    SIENNAH_EWP_RPM: 3875
+    SIENNAH_EWP_TARGET_VSS: 3900
+  response: 708056210439C9B
+- expected_values:
+    SIENNAH_EWP_RPM: 3900
+    SIENNAH_EWP_TARGET_VSS: 3900
+  response: 708056210439C9C
+- expected_values:
+    SIENNAH_EWP_RPM: 4075
+    SIENNAH_EWP_TARGET_VSS: 4100
+  response: 70805621043A4A3
+- expected_values:
+    SIENNAH_EWP_RPM: 4100
+    SIENNAH_EWP_TARGET_VSS: 4100
+  response: 70805621043A4A4
+- expected_values:
+    SIENNAH_EWP_RPM: 4125
+    SIENNAH_EWP_TARGET_VSS: 4100
+  response: 70805621043A4A5
+- expected_values:
+    SIENNAH_EWP_RPM: 4125
+    SIENNAH_EWP_TARGET_VSS: 4125
+  response: 70805621043A5A5

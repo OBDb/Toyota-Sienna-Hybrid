@@ -1,0 +1,10 @@
+command_id: 700.708.220103
+test_cases:
+- expected_values:
+    SIENNAH_ENG_ODO_RAW: 10406
+    SIENNAH_ENG_ODO_UNIT: MI
+  response: 70807620103020028A6
+- expected_values:
+    SIENNAH_ENG_ODO_RAW: 10407
+    SIENNAH_ENG_ODO_UNIT: MI
+  response: 70807620103020028A7
