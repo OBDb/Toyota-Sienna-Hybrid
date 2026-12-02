@@ -1,0 +1,20 @@
+command_id: 7D2.7DA.221060|fc=1,f=2021-
+test_cases:
+- expected_values:
+    SIENNAH_APP_V2: 0
+  response: 7DA0462106000
+- expected_values:
+    SIENNAH_APP_V2: 1
+  response: 7DA0462106002
+- expected_values:
+    SIENNAH_APP_V2: 6.5
+  response: 7DA046210600D
+- expected_values:
+    SIENNAH_APP_V2: 11.5
+  response: 7DA0462106017
+- expected_values:
+    SIENNAH_APP_V2: 12.5
+  response: 7DA0462106019
+- expected_values:
+    SIENNAH_APP_V2: 16.5
+  response: 7DA0462106021

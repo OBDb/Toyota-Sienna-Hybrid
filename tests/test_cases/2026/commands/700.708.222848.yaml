@@ -1,0 +1,17 @@
+command_id: 700.708.222848
+test_cases:
+- expected_values:
+    SIENNAH_EOP_CONTROL_VALVE: 99.94501
+  response: 70805622848051E
+- expected_values:
+    SIENNAH_EOP_CONTROL_VALVE: 638.19847
+  response: 7080562284820AD
+- expected_values:
+    SIENNAH_EOP_CONTROL_VALVE: 645.82786
+  response: '708056228482111'
+- expected_values:
+    SIENNAH_EOP_CONTROL_VALVE: 692.82491
+  response: '708056228482379'
+- expected_values:
+    SIENNAH_EOP_CONTROL_VALVE: 705.64228
+  response: '708056228482421'

@@ -1,0 +1,10 @@
+command_id: 7D2.7DA.2215E8|fc=1,f=2021-
+test_cases:
+- expected_values:
+    SIENNAH_12V_AH_IN: 1220.6
+    SIENNAH_12V_AH_OUT: 84.4
+    SIENNAH_READY_HOURS: 118
+  response: |-
+    7DA10146215E800002F
+    7DA21AE0000034C7F80
+    7DA22007600000F3002

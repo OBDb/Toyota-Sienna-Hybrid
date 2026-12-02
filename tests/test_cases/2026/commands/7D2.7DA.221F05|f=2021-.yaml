@@ -1,0 +1,29 @@
+command_id: 7D2.7DA.221F05|f=2021-
+test_cases:
+- expected_values:
+    SIENNAH_COOL_T: 44
+  response: 7DA04621F0554
+- expected_values:
+    SIENNAH_COOL_T: 45
+  response: 7DA04621F0555
+- expected_values:
+    SIENNAH_COOL_T: 47
+  response: 7DA04621F0557
+- expected_values:
+    SIENNAH_COOL_T: 48
+  response: 7DA04621F0558
+- expected_values:
+    SIENNAH_COOL_T: 52
+  response: 7DA04621F055C
+- expected_values:
+    SIENNAH_COOL_T: 59
+  response: 7DA04621F0563
+- expected_values:
+    SIENNAH_COOL_T: 63
+  response: 7DA04621F0567
+- expected_values:
+    SIENNAH_COOL_T: 65
+  response: 7DA04621F0569
+- expected_values:
+    SIENNAH_COOL_T: 67
+  response: 7DA04621F056B

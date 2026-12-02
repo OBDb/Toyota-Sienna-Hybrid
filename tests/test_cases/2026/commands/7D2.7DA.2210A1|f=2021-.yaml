@@ -1,0 +1,44 @@
+command_id: 7D2.7DA.2210A1|f=2021-
+test_cases:
+- expected_values:
+    SIENNAH_RPM: -428
+    SIENNAH_TQ: -17.75
+  response: |-
+    7DA100C6210A17E547F
+    7DA216C03007F720400
+- expected_values:
+    SIENNAH_RPM: -1
+    SIENNAH_TQ: 0
+  response: |-
+    7DA100C6210A17FFF80
+    7DA2100030080000400
+- expected_values:
+    SIENNAH_RPM: 0
+    SIENNAH_TQ: 12.75
+  response: |-
+    7DA100C6210A1800080
+    7DA216F030080660400
+- expected_values:
+    SIENNAH_RPM: 1
+    SIENNAH_TQ: -0.125
+  response: |-
+    7DA100C6210A1800180
+    7DA210003007FFF0400
+- expected_values:
+    SIENNAH_RPM: 2185
+    SIENNAH_TQ: -74
+  response: |-
+    7DA100C6210A188897D
+    7DA218D04007DB00400
+- expected_values:
+    SIENNAH_RPM: 5434
+    SIENNAH_TQ: 43.875
+  response: |-
+    7DA100C6210A1953A81
+    7DA214D0400815F0400
+- expected_values:
+    SIENNAH_RPM: 5561
+    SIENNAH_TQ: -2.625
+  response: |-
+    7DA100C6210A195B97F
+    7DA21EA04007FEB0400

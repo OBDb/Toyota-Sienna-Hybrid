@@ -1,0 +1,17 @@
+command_id: 700.708.221088
+test_cases:
+- expected_values:
+    SIENNAH_EXHAUST_VVT_ANGLE_B1: 0
+  response: '708056210880000'
+- expected_values:
+    SIENNAH_EXHAUST_VVT_ANGLE_B1: 8.96358
+  response: '708056210880396'
+- expected_values:
+    SIENNAH_EXHAUST_VVT_ANGLE_B1: 9.64708
+  response: 7080562108803DC
+- expected_values:
+    SIENNAH_EXHAUST_VVT_ANGLE_B1: 17.86857
+  response: '708056210880726'
+- expected_values:
+    SIENNAH_EXHAUST_VVT_ANGLE_B1: 25.10388
+  response: 708056210880A0B

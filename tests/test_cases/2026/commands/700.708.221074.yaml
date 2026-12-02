@@ -1,0 +1,29 @@
+command_id: 700.708.221074
+test_cases:
+- expected_values:
+    SIENNAH_EOP: 0.85938
+  response: 70805621074000B
+- expected_values:
+    SIENNAH_EOP: 1.17188
+  response: 70805621074000F
+- expected_values:
+    SIENNAH_EOP: 1.5625
+  response: '708056210740014'
+- expected_values:
+    SIENNAH_EOP: 2.57812
+  response: '708056210740021'
+- expected_values:
+    SIENNAH_EOP: 14.76562
+  response: 7080562107400BD
+- expected_values:
+    SIENNAH_EOP: 95.70312
+  response: 7080562107404C9
+- expected_values:
+    SIENNAH_EOP: 120.07812
+  response: '708056210740601'
+- expected_values:
+    SIENNAH_EOP: 121.875
+  response: '708056210740618'
+- expected_values:
+    SIENNAH_EOP: 128.51562
+  response: 70805621074066D

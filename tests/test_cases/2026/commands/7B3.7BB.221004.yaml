@@ -1,0 +1,32 @@
+command_id: 7B3.7BB.221004
+test_cases:
+- expected_values:
+    SIENNAH_STEERING_ANGLE: 1.5
+  response: 7BB06621004000100
+- expected_values:
+    SIENNAH_STEERING_ANGLE: 1.5
+  response: 7BB06621004000101
+- expected_values:
+    SIENNAH_STEERING_ANGLE: 6
+  response: 7BB06621004000403
+- expected_values:
+    SIENNAH_STEERING_ANGLE: 6
+  response: 7BB06621004000405
+- expected_values:
+    SIENNAH_STEERING_ANGLE: 6
+  response: 7BB066210040004F9
+- expected_values:
+    SIENNAH_STEERING_ANGLE: 16.5
+  response: 7BB06621004000BFD
+- expected_values:
+    SIENNAH_STEERING_ANGLE: 273
+  response: 7BB0662100400B607
+- expected_values:
+    SIENNAH_STEERING_ANGLE: -223.5
+  response: 7BB06621004FF6BFF
+- expected_values:
+    SIENNAH_STEERING_ANGLE: -37.5
+  response: 7BB06621004FFE7FD
+- expected_values:
+    SIENNAH_STEERING_ANGLE: -3
+  response: 7BB06621004FFFE02

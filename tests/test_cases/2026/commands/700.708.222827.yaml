@@ -1,0 +1,14 @@
+command_id: 700.708.222827
+test_cases:
+- expected_values:
+    SIENNAH_ELECTRIC_WATER_PUMP: 3840
+  response: '7080462282760'
+- expected_values:
+    SIENNAH_ELECTRIC_WATER_PUMP: 3880
+  response: '7080462282761'
+- expected_values:
+    SIENNAH_ELECTRIC_WATER_PUMP: 4080
+  response: '7080462282766'
+- expected_values:
+    SIENNAH_ELECTRIC_WATER_PUMP: 4120
+  response: '7080462282767'

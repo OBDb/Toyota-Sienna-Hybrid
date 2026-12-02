@@ -1,0 +1,20 @@
+command_id: 7D2.7DA.221F49|f=2021-
+test_cases:
+- expected_values:
+    SIENNAH_ACC_PEDAL_POS_1: 15.68627
+  response: 7DA04621F4928
+- expected_values:
+    SIENNAH_ACC_PEDAL_POS_1: 22.35294
+  response: 7DA04621F4939
+- expected_values:
+    SIENNAH_ACC_PEDAL_POS_1: 23.52941
+  response: 7DA04621F493C
+- expected_values:
+    SIENNAH_ACC_PEDAL_POS_1: 27.84314
+  response: 7DA04621F4947
+- expected_values:
+    SIENNAH_ACC_PEDAL_POS_1: 30.58824
+  response: 7DA04621F494E
+- expected_values:
+    SIENNAH_ACC_PEDAL_POS_1: 30.98039
+  response: 7DA04621F494F

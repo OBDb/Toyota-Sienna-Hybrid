@@ -1,0 +1,26 @@
+command_id: 7D2.7DA.221039|f=2021-
+test_cases:
+- expected_values:
+    SIENNAH_FRONT_REAR_MOTOR_TQ: -28.965
+  response: 7DA0762103925C30EDB
+- expected_values:
+    SIENNAH_FRONT_REAR_MOTOR_TQ: -28.964
+  response: 7DA0762103925C30EDC
+- expected_values:
+    SIENNAH_FRONT_REAR_MOTOR_TQ: -28.948
+  response: 7DA0762103925C30EEC
+- expected_values:
+    SIENNAH_FRONT_REAR_MOTOR_TQ: -28.947
+  response: 7DA0762103925C30EED
+- expected_values:
+    SIENNAH_FRONT_REAR_MOTOR_TQ: -28.843
+  response: 7DA07621039270A0F55
+- expected_values:
+    SIENNAH_FRONT_REAR_MOTOR_TQ: -28.826
+  response: 7DA07621039270A0F66
+- expected_values:
+    SIENNAH_FRONT_REAR_MOTOR_TQ: -28.825
+  response: 7DA07621039270A0F67
+- expected_values:
+    SIENNAH_FRONT_REAR_MOTOR_TQ: -28.824
+  response: 7DA07621039270A0F68

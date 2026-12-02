@@ -1,0 +1,10 @@
+command_id: 7D2.7DA.22106A|f=2021-
+test_cases:
+- expected_values:
+    SIENNAH_REAR_MOTOR: -8.875
+    SIENNAH_REAR_MOTOR_REGENERATIVE: -13.5
+  response: 7DA0762106A7FB97F94
+- expected_values:
+    SIENNAH_REAR_MOTOR: 0
+    SIENNAH_REAR_MOTOR_REGENERATIVE: 0
+  response: 7DA0762106A80008000

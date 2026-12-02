@@ -1,0 +1,14 @@
+command_id: 700.708.221F3C
+test_cases:
+- expected_values:
+    SIENNAH_CAT_T_11: 408.9
+  response: 70805621F3C1189
+- expected_values:
+    SIENNAH_CAT_T_11: 444.2
+  response: 70805621F3C12EA
+- expected_values:
+    SIENNAH_CAT_T_11: 528.4
+  response: 70805621F3C1634
+- expected_values:
+    SIENNAH_CAT_T_11: 589.3
+  response: 70805621F3C1895
