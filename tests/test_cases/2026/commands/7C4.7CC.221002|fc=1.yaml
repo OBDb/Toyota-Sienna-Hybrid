@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     SIENNAH_AAT_7C4_V2: 25.62
   response: 7CC056210020A02
+- expected_values:
+    SIENNAH_AAT_7C4_V2: 28.86
+  response: 7CC056210020B46

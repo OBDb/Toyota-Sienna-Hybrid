@@ -18,3 +18,6 @@ test_cases:
 - expected_values:
     SIENNAH_INVRT_COOLANT_T: 32
   response: 7DA046210B248
+- expected_values:
+    SIENNAH_INVRT_COOLANT_T: 33
+  response: 7DA046210B249

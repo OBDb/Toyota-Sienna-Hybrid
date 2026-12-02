@@ -4,5 +4,5 @@ test_cases:
     SIENNAH_AUX_BAT_V: 14.18616
   response: 7DA056210022D6C
 - expected_values:
-    SIENNAH_AUX_BAT_V: 14.31304
-  response: 7DA056210022DD4
+    SIENNAH_AUX_BAT_V: 14.33256
+  response: 7DA056210022DE4

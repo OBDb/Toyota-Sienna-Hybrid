@@ -15,3 +15,12 @@ test_cases:
 - expected_values:
     SIENNAH_ECU_INTERNAL_T: 32
   response: '7080462105E48'
+- expected_values:
+    SIENNAH_ECU_INTERNAL_T: 33
+  response: '7080462105E49'
+- expected_values:
+    SIENNAH_ECU_INTERNAL_T: 34
+  response: 7080462105E4A
+- expected_values:
+    SIENNAH_ECU_INTERNAL_T: 35
+  response: 7080462105E4B

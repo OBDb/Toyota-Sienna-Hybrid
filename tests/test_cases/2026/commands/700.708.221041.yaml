@@ -8,3 +8,7 @@ test_cases:
     SIENNAH_ECT_IGN: 21.25
     SIENNAH_ECT_INIT: 66.25
   response: 7080562104162AA
+- expected_values:
+    SIENNAH_ECT_IGN: 50
+    SIENNAH_ECT_INIT: 44.375
+  response: '708056210419087'

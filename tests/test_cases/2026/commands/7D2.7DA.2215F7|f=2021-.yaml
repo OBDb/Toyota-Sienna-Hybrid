@@ -1,14 +1,14 @@
 command_id: 7D2.7DA.2215F7|f=2021-
 test_cases:
 - expected_values:
-    SIENNAH_12V_C: 4.6731
-  response: 7DA056215F784C9
+    SIENNAH_12V_C: 4.52432
+  response: 7DA056215F784A2
 - expected_values:
     SIENNAH_12V_C: 4.85239
   response: 7DA056215F784F8
 - expected_values:
-    SIENNAH_12V_C: 4.94394
-  response: 7DA056215F78510
+    SIENNAH_12V_C: 4.90961
+  response: 7DA056215F78507
 - expected_values:
     SIENNAH_12V_C: 6.94666
   response: 7DA056215F7871D

@@ -7,6 +7,9 @@ test_cases:
     SIENNAH_COOL_T: 45
   response: 7DA04621F0555
 - expected_values:
+    SIENNAH_COOL_T: 46
+  response: 7DA04621F0556
+- expected_values:
     SIENNAH_COOL_T: 47
   response: 7DA04621F0557
 - expected_values:

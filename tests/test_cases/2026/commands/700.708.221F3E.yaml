@@ -1,8 +1,8 @@
 command_id: 700.708.221F3E
 test_cases:
 - expected_values:
-    SIENNAH_CAT_T_12: 316.3
-  response: 70805621F3E0DEB
+    SIENNAH_CAT_T_12: 39.1
+  response: 70805621F3E0317
 - expected_values:
     SIENNAH_CAT_T_12: 471.8
   response: 70805621F3E13FE

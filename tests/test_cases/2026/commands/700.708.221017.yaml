@@ -4,6 +4,9 @@ test_cases:
     SIENNAH_INJ_VOL: 0
   response: '708056210170000'
 - expected_values:
+    SIENNAH_INJ_VOL: 1.38219
+  response: '708056210171147'
+- expected_values:
     SIENNAH_INJ_VOL: 1.90781
   response: 7080562101717D9
 - expected_values:

@@ -7,6 +7,9 @@ test_cases:
     SIENNAH_INTAKE_VVT_TARGET_ANGLE_B1: 19.99718
   response: 7080562106F0800
 - expected_values:
+    SIENNAH_INTAKE_VVT_TARGET_ANGLE_B1: 29.0584
+  response: 7080562106F0BA0
+- expected_values:
     SIENNAH_INTAKE_VVT_TARGET_ANGLE_B1: 30.23011
   response: 7080562106F0C18
 - expected_values:

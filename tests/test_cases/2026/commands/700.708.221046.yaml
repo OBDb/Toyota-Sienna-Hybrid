@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     SIENNAH_COOLING_FAN_DUTY_RATIO: 41
   response: '7080462104652'
+- expected_values:
+    SIENNAH_COOLING_FAN_DUTY_RATIO: 47.5
+  response: 708046210465F

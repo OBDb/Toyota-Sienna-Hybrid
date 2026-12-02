@@ -1,32 +1,17 @@
 command_id: 7D2.7DA.221040|f=2021-
 test_cases:
 - expected_values:
-    SIENNAH_TRANSAXLE_OIL_T: 25
-  response: 7DA06621040C81041
-- expected_values:
-    SIENNAH_TRANSAXLE_OIL_T: 25
-  response: 7DA06621040C84041
-- expected_values:
-    SIENNAH_TRANSAXLE_OIL_T: 24
-  response: 7DA06621040C88040
+    SIENNAH_TRANSAXLE_OIL_T: 30
+  response: 7DA06621040C34046
 - expected_values:
     SIENNAH_TRANSAXLE_OIL_T: 24
   response: 7DA06621040C90040
-- expected_values:
-    SIENNAH_TRANSAXLE_OIL_T: 23
-  response: 7DA06621040C9803F
 - expected_values:
     SIENNAH_TRANSAXLE_OIL_T: 23
   response: 7DA06621040CA003F
 - expected_values:
     SIENNAH_TRANSAXLE_OIL_T: 22
   response: 7DA06621040CA703E
-- expected_values:
-    SIENNAH_TRANSAXLE_OIL_T: 22
-  response: 7DA06621040CAA03E
-- expected_values:
-    SIENNAH_TRANSAXLE_OIL_T: 22
-  response: 7DA06621040CAB03E
 - expected_values:
     SIENNAH_TRANSAXLE_OIL_T: 22
   response: 7DA06621040CAC03E

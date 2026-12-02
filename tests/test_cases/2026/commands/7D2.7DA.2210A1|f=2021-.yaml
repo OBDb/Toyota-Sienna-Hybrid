@@ -14,6 +14,12 @@ test_cases:
     7DA2100030080000400
 - expected_values:
     SIENNAH_RPM: 0
+    SIENNAH_TQ: 0
+  response: |-
+    7DA100C6210A1800080
+    7DA2100030080000400
+- expected_values:
+    SIENNAH_RPM: 0
     SIENNAH_TQ: 12.75
   response: |-
     7DA100C6210A1800080
@@ -24,6 +30,12 @@ test_cases:
   response: |-
     7DA100C6210A1800180
     7DA210003007FFF0400
+- expected_values:
+    SIENNAH_RPM: 1512
+    SIENNAH_TQ: 64.125
+  response: |-
+    7DA100C6210A185E882
+    7DA2101030082010400
 - expected_values:
     SIENNAH_RPM: 2185
     SIENNAH_TQ: -74
