@@ -7,8 +7,8 @@ test_cases:
     SIENNAH_FUEL_LEVEL: 12.79
   response: 7C80562102204FF
 - expected_values:
-    SIENNAH_FUEL_LEVEL: 28.16
-  response: 7C8056210220B00
+    SIENNAH_FUEL_LEVEL: 25.6
+  response: 7C8056210220A00
 - expected_values:
     SIENNAH_FUEL_LEVEL: 66.56
   response: 7C8056210221A00
