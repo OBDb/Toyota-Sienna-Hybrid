@@ -1,11 +1,11 @@
 command_id: 7D2.7DA.221F9A|f=2021-
 test_cases:
 - expected_values:
-    SIENNAH_HVBAT_C: 169.3
+    SIENNAH_HVBAT_C: 129
     SIENNAH_HVBAT_V: 261
   response: |-
     7DA1009621F9A0E0041
-    7DA2140069D00000000
+    7DA2140050A00000000
 - expected_values:
     SIENNAH_HVBAT_C: 77.9
     SIENNAH_HVBAT_V: 267
