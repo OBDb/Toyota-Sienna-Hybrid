@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     SIENNAH_CABIN_T_V2: 25.69
   response: 7CC056210010A09
+- expected_values:
+    SIENNAH_CABIN_T_V2: 30.97
+  response: 7CC056210010C19

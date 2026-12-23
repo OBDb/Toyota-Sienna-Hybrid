@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     SIENNAH_HVAC_SET_RAW: 46
   response: 7CC046210362E
+- expected_values:
+    SIENNAH_HVAC_SET_RAW: 55
+  response: 7CC0462103637

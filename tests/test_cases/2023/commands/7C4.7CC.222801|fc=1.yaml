@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     SIENNAH_BLOWER: 7
   response: 7CC0462280107
+- expected_values:
+    SIENNAH_BLOWER: 7
+  response: 7CC046228011A
