@@ -16,12 +16,11 @@ test_cases:
     7582A21003A00000000
 - expected_values:
     SIENNAH_TT_1: 5
-    SIENNAH_TT_2: 5
-    SIENNAH_TT_3: 7
+    SIENNAH_TT_3: 5
     SIENNAH_TT_4: 7
   response: |-
-    7582A10086210042D2D
-    7582A212F2F00000000
+    7582A10086210042D00
+    7582A212D2F00000000
 - expected_values:
     SIENNAH_TT_1: 6
     SIENNAH_TT_2: 6
